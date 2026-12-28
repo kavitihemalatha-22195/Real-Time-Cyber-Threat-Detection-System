@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Threat Detection System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛡️ Cyber Threat Detection System</h1>
+    <p>Real-Time Security Monitoring Dashboard</p>
+</header>
+
+<div class="container">
+
+    <section class="status">
+        <div>
+            <h2>System Status</h2>
+            <p><span class="live-dot"></span> Monitoring Active</p>
+        </div>
+        <div class="time">
+            <h3 id="clock">00:00:00</h3>
+            <p>Current Time</p>
+        </div>
+    </section>
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h3>Total Events</h3>
+            <h2 id="totalEvents">0</h2>
+            <p>Network activity</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Threats Detected</h3>
+            <h2 id="threatCount">0</h2>
+            <p>Suspicious events</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>High Severity</h3>
+            <h2 id="highThreats">0</h2>
+            <p>Critical alerts</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>System Health</h3>
+            <h2 id="health">100%</h2>
+            <p>Demo health indicator</p>
+        </div>
+
+    </section>
+
+    <section class="dashboard">
+
+        <div class="panel">
+            <h2>📡 Network Activity</h2>
+            <div class="activity">
+                <span>Normal Traffic</span>
+                <div class="bar">
+                    <div id="normalBar"></div>
+                </div>
+                <span id="normalValue">0%</span>
+            </div>
+
+            <div class="activity">
+                <span>Suspicious Traffic</span>
+                <div class="bar">
+                    <div id="suspiciousBar"></div>
+                </div>
+                <span id="suspiciousValue">0%</span>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>🔍 Threat Overview</h2>
+            <div id="threatOverview">
+                No threats detected yet.
+            </div>
+        </div>
+
+    </section>
+
+    <section class="alerts">
+        <div class="alert-heading">
+            <h2>🚨 Security Alert Logs</h2>
+            <button onclick="clearLogs()">Clear Logs</button>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Event</th>
+                        <th>Category</th>
+                        <th>Severity</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="alertTable">
+                    <tr>
+                        <td colspan="5">Waiting for security events...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="controls">
+        <h2>Monitoring Controls</h2>
+        <button id="monitorBtn" onclick="toggleMonitoring()">
+            Stop Monitoring
+        </button>
+        <button onclick="generateEvent()">
+            Generate Test Event
+        </button>
+    </section>
+
+</div>
+
+<footer>
+    <p>Cyber Threat Detection System | Built with HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
